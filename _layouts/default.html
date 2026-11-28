@@ -18,24 +18,20 @@
       <header>
 
         {% if site.logo %}
-          <a href="https://blog.lukach.io/"><img src="{{site.logo | relative_url}}" alt="Lunker - Gone Fishing!" /></a>
+          <img src="{{ site.logo | relative_url }}" alt="Gone Fishing!" />
         {% endif %}
 
-        <h2>{{ site.title | default: site.github.repository_name }}</h2>
-
-        <p class="view"><a href="https://lukach.awsapps.com/start">Amazon Cloud</a></p>
-        <p class="view"><a href="https://github.com/jblukach">GitHub Profile</a></p>
-        <p class="view"><a href="https://vacationphotos.shootproof.com">Vacation Photos</a></p>
-        
       </header>
       <section>
+
+      <h2>{{ site.title | default: site.github.repository_name }}</h2>
 
       {{ content }}
 
       </section>
       <footer>
 
-        <p>&copy; 2026 lukach.io</p>
+        <p>&copy; 2026 <a href="{{ site.url }}">{{ site.description }}</a></p>
 
       </footer>
     </div>
