@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "ClickOps #22 - CloudWatch Unified Data Management"
+title: "ClickOps #23 - CloudWatch Unified Data Management"
 author: "John Lukach"
 tags: aws cloudtrail lake logs
 ---
