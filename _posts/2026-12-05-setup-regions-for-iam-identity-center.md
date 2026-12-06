@@ -13,7 +13,7 @@ First, a multi-region Customer Managed KMS key needs to be created.
 
 [![create-customer-kms-key](/images/2026/12/05/1-create-customer-kms-key.png)](/images/2026/12/05/1-create-customer-kms-key.png)
 
-Next, add the alias and descrtipoing for the key being created.
+Next, add the alias and description for the key being created.
 
 [![add-kms-key-labels](/images/2026/12/05/2-add-kms-key-labels.png)](/images/2026/12/05/2-add-kms-key-labels.png)
 
@@ -21,7 +21,7 @@ Skip, to step 5 to edit the key policy and follow the provided documentation.
 
 [https://docs.aws.amazon.com/singlesignon/latest/userguide/baseline-KMS-key-policy.html](https://docs.aws.amazon.com/singlesignon/latest/userguide/baseline-KMS-key-policy.html)
 
-Make sure to include the managagment and delegated administrator account ids in the resource policy. Once completed, replicate the newly created KMS key to the regions where you want to provide multi-region support for AWS IAM Identity Center.
+Make sure to include the management and delegated administrator account ids in the resource policy. Once completed, replicate the newly created KMS key to the regions where you want to provide multi-region support for AWS IAM Identity Center.
 
 [![replicate-keys](/images/2026/12/05/3-replicate-keys.png)](/images/2026/12/05/3-replicate-keys.png)
 
