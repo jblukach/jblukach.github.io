@@ -5,7 +5,7 @@ author: "John Lukach"
 tags: aws block bucket public s3
 ---
 
-How many countless security incidents have occurred due to an S3 bucket being made public? One of my favorite releases from re:Invent this year is S3 Policies!
+Public S3 buckets have caused many security incidents. One of my favorite releases from re:Invent this year was S3 Policies. This walkthrough shows how I enabled the feature and attached a policy to block public bucket access.
 
 ### Enable S3 Policies
 

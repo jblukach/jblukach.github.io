@@ -5,7 +5,7 @@ author: "John Lukach"
 tags: aws route53 failover policy
 ---
 
-I always want everything to be Infrastructure as Code (IaC); however, that is not always possible! The Route53 for Failover routing policy has an issue with the Cloud Development Kit (CDK) constructs when deploying.
+I prefer managing resources with infrastructure as code (IaC), but I ran into a deployment issue with the Cloud Development Kit (CDK) constructs for a Route 53 failover routing policy. This walkthrough shows the console steps I used instead.
 
 [![route53 failover policy](/images/2025/12/25/1-route53-failover.png)](/images/2025/12/25/1-route53-failover.png)
 

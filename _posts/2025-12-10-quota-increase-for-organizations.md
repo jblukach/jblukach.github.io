@@ -5,7 +5,7 @@ author: "John Lukach"
 tags: aws accounts service quotas
 ---
 
-I hit the concurrent account-creation limit of five, with a quota max of ten accounts. I needed to request an increase in the default maximum number of accounts, as I prefer to use account boundaries for security. I should have started with new accounts for CloudTrail logs and GuardDuty monitoring. Now, my new landing zone is pending AWS support to increase the service quotas.
+I reached the concurrent account-creation limit of five, with a maximum quota of ten accounts. To continue, I needed to request an increase to the AWS Organizations account quota. I prefer using separate accounts as security boundaries, and I should have created dedicated accounts for CloudTrail logs and GuardDuty monitoring first. My landing zone setup is now waiting for AWS Support to increase the quota.
 
 ### Quota Increase: Organizations
 

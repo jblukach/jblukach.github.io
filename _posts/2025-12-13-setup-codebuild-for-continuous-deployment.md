@@ -5,7 +5,7 @@ author: "John Lukach"
 tags: aws cicd codebuild github actions oidc
 ---
 
-I want all my stacks to deploy once a month with CodeBuild for Continuous Deployment, triggered by a GitHub Action that uses an OpenID Connect (OIDC) provider.
+I want CodeBuild to deploy my stacks once a month for continuous deployment. A GitHub Actions workflow triggers the build using an OpenID Connect (OIDC) provider.
 
 [![github oidc](/images/2025/12/13/1-codebuild.png)](/images/2025/12/13/1-codebuild.png)
 
@@ -27,7 +27,7 @@ I want all my stacks to deploy once a month with CodeBuild for Continuous Deploy
 
 [![codebuild deployment](/images/2025/12/13/8-codebuild.png)](/images/2025/12/13/8-codebuild.png)
 
-The GitHub Role ARN deployed by the OIDC stack needs to be an Actions Repository Secret for account assumption.
+Save the GitHub role ARN deployed by the OIDC stack as a GitHub Actions repository secret. The workflow uses it to assume the role.
 
 [https://github.com/jblukach/domains/blob/main/domains/domains_stack.py](https://github.com/jblukach/domains/blob/main/domains/domains_stack.py)
 
@@ -35,7 +35,7 @@ The GitHub Role ARN deployed by the OIDC stack needs to be an Actions Repository
 
 [![github action secrets](/images/2025/12/13/10-codebuild.png)](/images/2025/12/13/10-codebuild.png)
 
-I am now ready to add a GitHub Action to support my Continuous Deployment goal!
+The repository is now ready for a GitHub Actions workflow to run the deployment.
 
 [https://github.com/jblukach/domains/blob/main/.github/workflows/domains.yaml](https://github.com/jblukach/domains/blob/main/.github/workflows/domains.yaml)
 

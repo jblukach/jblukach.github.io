@@ -5,27 +5,27 @@ author: "John Lukach"
 tags: aws eventbridge rule sns
 ---
 
-If an alert goes off and no one knows about it, what is the point?
+If an alert fires and no one hears about it, what is the point?
 
-The simplest entry point is to set up email notifications using the Simple Notification Service (SNS) and an EventBridge Rule to alert on GuardDuty findings from the centralized Security Hub.
+For a simple starting point, use Amazon Simple Notification Service (SNS) and an EventBridge rule to email GuardDuty findings from the centralized Security Hub.
 
-### Create SNS Topic
+### Create an SNS topic
 
 [![sns topic](/images/2025/12/17/1-securityalert.png)](/images/2025/12/17/1-securityalert.png)
 
-### Create Subscription
+### Create an email subscription
 
 [![sns subscription](/images/2025/12/17/2-securityalert.png)](/images/2025/12/17/2-securityalert.png)
 
 [![sns subscription](/images/2025/12/17/3-securityalert.png)](/images/2025/12/17/3-securityalert.png)
 
-### Validate Email
+### Confirm the email subscription
 
 [![sns email validation](/images/2025/12/17/4-securityalert.png)](/images/2025/12/17/4-securityalert.png)
 
 [![sns email validation](/images/2025/12/17/5-securityalert.png)](/images/2025/12/17/5-securityalert.png)
 
-### Create EventBridge Rule
+### Create an EventBridge rule
 
 [![eventbridge rule](/images/2025/12/17/6-securityalert.png)](/images/2025/12/17/6-securityalert.png)
 

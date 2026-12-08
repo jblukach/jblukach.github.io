@@ -5,7 +5,7 @@ author: "John Lukach"
 tags: aws budget cost anomaly
 ---
 
-AWS automatically created a cost anomaly monitor when I made the new management account. I cleared out the default so I could set up my own.
+AWS automatically created a cost anomaly monitor when I created the management account. I removed the default monitor before setting up my own.
 
 [![cost anomaly](/images/2025/12/22/1-cost-anomaly.png)](/images/2025/12/22/1-cost-anomaly.png)
 
@@ -13,13 +13,13 @@ AWS automatically created a cost anomaly monitor when I made the new management 
 
 [![cost anomaly](/images/2025/12/22/3-cost-anomaly.png)](/images/2025/12/22/3-cost-anomaly.png)
 
-I am interested in being notified of any service cost increases of 10%. I wanted to do increments, but I was only allowed one AWS Services monitor.
+I want to be notified when service costs increase by 10%. I wanted to configure multiple increments, but the console allowed only one AWS Services monitor.
 
 [![cost anomaly](/images/2025/12/22/4-cost-anomaly.png)](/images/2025/12/22/4-cost-anomaly.png)
 
 [![cost anomaly](/images/2025/12/22/5-cost-anomaly.png)](/images/2025/12/22/5-cost-anomaly.png)
 
-Detections can only be alerted by an SNS Topic, so I used an email subscription for now.
+An SNS topic is required for notifications, so I used an email subscription.
 
 [![cost anomaly](/images/2025/12/22/6-cost-anomaly.png)](/images/2025/12/22/6-cost-anomaly.png)
 

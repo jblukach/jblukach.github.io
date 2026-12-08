@@ -5,7 +5,7 @@ author: "John Lukach"
 tags: aws budget alert cost
 ---
 
-I set up budget alerts for $20 increments, typically delayed by 24 hours.
+I configured budget alerts in $20 increments. Notifications are typically delayed by about 24 hours.
 
 [![budget alert](/images/2025/12/23/1-budget-alert.png)](/images/2025/12/23/1-budget-alert.png)
 

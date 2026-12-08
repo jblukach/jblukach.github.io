@@ -5,7 +5,7 @@ author: "John Lukach"
 tags: aws api gateway logs
 ---
 
-I always want everything to be Infrastructure as Code (IaC); however, that is not always possible! While I can create the API Gateway Role for writing logs to CloudWatch, I do not have a way to perform the one-time configuration per region using the Cloud Development Kit (CDK).
+I prefer managing resources with infrastructure as code (IaC), but some configuration still requires a console step. Although the Cloud Development Kit (CDK) can create the API Gateway role for writing logs to CloudWatch, I could not use it to perform the one-time configuration in each Region.
 
 [![api gateway logs](/images/2025/12/24/1-api-logging.png)](/images/2025/12/24/1-api-logging.png)
 
@@ -13,7 +13,7 @@ I always want everything to be Infrastructure as Code (IaC); however, that is no
 
 [![api gateway logs](/images/2025/12/24/3-api-logging.png)](/images/2025/12/24/3-api-logging.png)
 
-The API Gateway for HTTP has an issue with the CDK constructs on the automatic $Default stage for the logging configuration.
+I also ran into an issue configuring logging for the automatically created `$Default` stage of an API Gateway HTTP API using CDK constructs.
 
 [![api gateway logs](/images/2025/12/24/4-api-logging.png)](/images/2025/12/24/4-api-logging.png)
 

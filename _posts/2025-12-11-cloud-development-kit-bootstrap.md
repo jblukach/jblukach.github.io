@@ -5,15 +5,15 @@ author: "John Lukach"
 tags: aws cdk cloudformation stacksets bootstrap
 ---
 
-CloudFormation StackSets is used to deploy the Cloud Development Kit (CDK) Bootstrap, which will help me move from ClickOps to Infrastructure-as-Code (IaC). In the management account, I need to enable trust access for the organization.
+I use CloudFormation StackSets to deploy the Cloud Development Kit (CDK) bootstrap template across the organization as I move from ClickOps to infrastructure as code (IaC). First, enable trusted access for CloudFormation StackSets in the management account.
 
 [![organization trust](/images/2025/12/11/1-stacksets.png)](/images/2025/12/11/1-stacksets.png)
 
-I previously set up a new StackSets account to register the delegated administrator from the management account.
+I created a dedicated StackSets account and registered it as a delegated administrator from the management account.
 
 [![delegated administrator](/images/2025/12/11/2-stacksets.png)](/images/2025/12/11/2-stacksets.png)
 
-In the StackSets account, I need to create an S3 bucket to host the CDK Bootstrap  CloudFormation template.
+In the StackSets account, create an S3 bucket to host the CDK bootstrap CloudFormation template.
 
 [https://github.com/jblukach/cdkv2/blob/main/bootstrap/template.yaml](https://github.com/jblukach/cdkv2/blob/main/bootstrap/template.yaml)
 
@@ -21,9 +21,9 @@ In the StackSets account, I need to create an S3 bucket to host the CDK Bootstra
 
 [![s3 bucket](/images/2025/12/11/4-stacksets.png)](/images/2025/12/11/4-stacksets.png)
 
-[![s3 bucket](/images/2025/12/11/5-stacksets.png)](/images/2025/12/11/5-stacksets.png))
+[![s3 bucket](/images/2025/12/11/5-stacksets.png)](/images/2025/12/11/5-stacksets.png)
 
-The S3 bucket needs the s3:GetObject permission across the organization, granted via a Bucket Policy.
+The bucket policy needs to allow organization members to list the bucket and download its objects.
 
 [![bucket policy](/images/2025/12/11/6-stacksets.png)](/images/2025/12/11/6-stacksets.png)
 
@@ -61,7 +61,7 @@ The S3 bucket needs the s3:GetObject permission across the organization, granted
 }
 ```
 
-Now I can set up a Service-Managed StackSet that handles the IAM permissions.
+Now create a service-managed StackSet to configure the required IAM permissions.
 
 [![stacksets](/images/2025/12/11/7-stacksets.png)](/images/2025/12/11/7-stacksets.png)
 

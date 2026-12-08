@@ -5,64 +5,68 @@ author: "John Lukach"
 tags: aws agent billing budget cost finops
 ---
 
-## Management Account
+This walkthrough sets up the AWS Ops Agent for FinOps Preview across an organization, using a delegated administrator account and Billing and Cost Management Data Hub.
 
-The budget and cost anomaly emails were very manual, and limiting who has access to the management account is a win!
+## Management account
+
+Budget and cost anomaly emails required a lot of manual work. Delegating access also helps limit who needs access to the management account.
 
 ### AWS Ops Agent for FinOps - Preview
 
 [![setup-organization-wide-access](/images/2026/12/07/1-setup-organization-wide-access.png)](/images/2026/12/07/1-setup-organization-wide-access.png)
 
-Previously, we created a new empty account to delegate FinOps Agent access.
+As described in an earlier post, I created a new, empty account to delegate FinOps Agent access.
 
 [![choose-delegated-administrator](/images/2026/12/07/2-choose-delegated-administrator.png)](/images/2026/12/07/2-choose-delegated-administrator.png)
 
-AWS Billing and Cost Management Data Hub is the only new item to set up, but we will validate the configurations for the rest as well.
+The AWS Billing and Cost Management Data Hub is the only new management-account component to set up. I also review the existing configuration.
 
 [![optional-cost-management-tools](/images/2026/12/07/3-optional-cost-management-tools.png)](/images/2026/12/07/3-optional-cost-management-tools.png)
 
-Finish Setup
+Select **Finish setup**.
 
 ### Data Hub - Preview
 
 [![data-hub-preview](/images/2026/12/07/4-data-hub-preview.png)](/images/2026/12/07/4-data-hub-preview.png)
 
-Create Dataset in the Management Account for Organization-wide access
+Create a dataset in the management account for organization-wide access.
 
 [![data-hub-create-dataset](/images/2026/12/07/5-data-hub-create-dataset.png)](/images/2026/12/07/5-data-hub-create-dataset.png)
 
-## Delegated Administrator Account
+## Delegated administrator account
 
-Create Organization-wide agent
+Create an organization-wide agent.
 
 [![create-org-wide-agent](/images/2026/12/07/6-create-org-wide-agent.png)](/images/2026/12/07/6-create-org-wide-agent.png)
 
-Name your agent; you can change this later.
+Choose a name for the agent. You can change it later.
 
 [![name-your-agent](/images/2026/12/07/7-name-your-agent.png)](/images/2026/12/07/7-name-your-agent.png)
 
-Create role for access to the WebUI
+Create the role that provides access to the web UI.
 
 [![create-webui-role](/images/2026/12/07/8-create-webui-role.png)](/images/2026/12/07/8-create-webui-role.png)
 
-Check Use Data Hub for this Agent
+Select **Use Data Hub for this agent**.
 
 
 [![use-data-hub-for-agent](/images/2026/12/07/9-use-data-hub-for-agent.png)](/images/2026/12/07/9-use-data-hub-for-agent.png)
 
-Set up Slack or Jira
+Set up the Slack or Jira integration.
 
 [![third-party-integrations](/images/2026/12/07/10-third-party-integrations.png)](/images/2026/12/07/10-third-party-integrations.png)
 
-Create Agent
+Review the configuration and create the agent.
 
 [![review-and-create](/images/2026/12/07/11-review-and-create.png)](/images/2026/12/07/11-review-and-create.png)
 
-In the upper right-hand corner, click the “Open agent with IAM” button to access AWS Ops Agent for FinOps, which will already have access to the created Data Hub.
+In the upper-right corner, click **Open agent with IAM** to access AWS Ops Agent for FinOps. It will already have access to the Data Hub you created.
 
 [![open-agent-with-iam](/images/2026/12/07/12-open-agent-with-iam.png)](/images/2026/12/07/12-open-agent-with-iam.png)
 
 ### Slack Integration
+
+Before setting up the connection, add AWS Ops Agent for FinOps to the Slack channels it needs to access.
 
 [![slack-integration-setup](/images/2026/12/07/13-slack-integration-setup.png)](/images/2026/12/07/13-slack-integration-setup.png)
 
@@ -72,12 +76,10 @@ In the upper right-hand corner, click the “Open agent with IAM” button to ac
 
 [![completed-slack-integration](/images/2026/12/07/16-completed-slack-integration.png)](/images/2026/12/07/16-completed-slack-integration.png)
 
-Add AWS Ops Agent for FinOps to specific Slack channels prior to setup.
-
 [![slack-channel-access](/images/2026/12/07/17-slack-channel-access.png)](/images/2026/12/07/17-slack-channel-access.png)
 
 ### Cost Optimization Hub
 
-Verify the settings currently configured in Cost Optimization Hub for the new FinOps agent.
+Verify the Cost Optimization Hub settings used by the new FinOps agent.
 
 [![cost-optimization-hub](/images/2026/12/07/18-cost-optimization-hub.png)](/images/2026/12/07/18-cost-optimization-hub.png)

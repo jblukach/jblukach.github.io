@@ -2,14 +2,14 @@
 layout: post
 title: "ClickOps #6 - Transfer Domain to another AWS Account"
 author: "John Lukach"
-tags: aws dns domain hostzone route53
+tags: aws dns domain hosted-zone route53
 ---
 
-Now that CloudFormation StackSets has deployed the Cloud Development Kit (CDK) Bootstrap, I can start using Infrastructure as Code (IaC) from my GitHub Profile to set up Route53 Public Host Zones.
+Now that CloudFormation StackSets has deployed the Cloud Development Kit (CDK) bootstrap template, I can use infrastructure as code (IaC) from my GitHub profile to create Route 53 public hosted zones.
 
 [https://github.com/jblukach/domains](https://github.com/jblukach/domains)
 
-The host zone in the destination account must exist before transferring the name servers from the existing account to avoid a DNS interruption.
+Create the hosted zone in the destination account before updating the name servers from the existing account. This avoids interrupting DNS.
 
 [![transfer domain out](/images/2025/12/12/1-registered-domains.png)](/images/2025/12/12/1-registered-domains.png)
 
@@ -17,11 +17,11 @@ The host zone in the destination account must exist before transferring the name
 
 [![transfer domain out](/images/2025/12/12/3-registered-domains.png)](/images/2025/12/12/3-registered-domains.png)
 
-Once the new host zone has taken over the name servers to provide DNS, I am ready to transfer the registered domain. The first step is to turn off the transfer lock, which will trigger a security email notification.
+Once the new hosted zone is serving DNS, transfer the registered domain. First, turn off the transfer lock; this triggers a security email notification.
 
 [![transfer lock](/images/2025/12/12/4-registered-domains.png)](/images/2025/12/12/4-registered-domains.png)
 
-Once the transfer lock is off, the domain transfer to another AWS account can begin.
+After turning off the transfer lock, start the domain transfer to the destination AWS account.
 
 [![transfer domain out](/images/2025/12/12/5-registered-domains.png)](/images/2025/12/12/5-registered-domains.png)
 
@@ -29,12 +29,12 @@ Once the transfer lock is off, the domain transfer to another AWS account can be
 
 [![transfer domain out](/images/2025/12/12/7-registered-domains.png)](/images/2025/12/12/7-registered-domains.png)
 
-Now go to the new AWS account that will host the domain, select the domain, and enter the generated password. Historically, this required a support ticket, which delayed the domain transfer.
+In the destination AWS account, select the domain and enter the generated password. Previously, this step required a support ticket and delayed the transfer.
 
 [![transfer domain in](/images/2025/12/12/8-registered-domains.png)](/images/2025/12/12/8-registered-domains.png)
 
 [![transfer domain in](/images/2025/12/12/9-registered-domains.png)](/images/2025/12/12/9-registered-domains.png)
 
-Remember to turn the transfer lock back on!
+Remember to turn the transfer lock back on.
 
 [![transfer lock](/images/2025/12/12/10-registered-domains.png)](/images/2025/12/12/10-registered-domains.png)
