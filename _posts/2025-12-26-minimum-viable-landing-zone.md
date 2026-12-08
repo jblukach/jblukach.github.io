@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Builder #1 - Minimum Viable Landing Zone"
+title: "BuildIt #1 - Minimum Viable Landing Zone"
 author: "John Lukach"
 tags: aws minimum viable landing zone
 ---

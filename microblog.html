@@ -1,0 +1,16 @@
+---
+layout: default
+title: MicroBlog
+permalink: /microblog/
+---
+
+<h2>MicroBlog Posts</h2>
+
+{% for post in site.posts %}
+  {% if post.title contains "MicroBlog #" %}
+    <p class="view">
+      <a href="{{ post.url | relative_url }}">{{ post.title }}</a><br />
+      by {{ post.author | default: site.author }} on {{ post.date | date: "%B %d, %Y" }}
+    </p>
+  {% endif %}
+{% endfor %}

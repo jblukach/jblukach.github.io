@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Builder #2 - APIs for Data, MCP for Discovery"
+title: "BuildIt #2 - APIs for Data, MCP for Discovery"
 author: "John Lukach"
 tags: aws api mcp strategy
 ---

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Builder #4 - Highly Available Customer Identity"
+title: "BuildIt #4 - Highly Available Customer Identity"
 author: "John Lukach"
 tags: aws cognito identity failover mfa cloudfront passkeys
 ---

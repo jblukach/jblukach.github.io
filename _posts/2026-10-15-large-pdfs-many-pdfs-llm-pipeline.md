@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Builder #3 - Large PDFs, Many PDFs: LLM Pipeline"
+title: "BuildIt #3 - Large PDFs, Many PDFs: LLM Pipeline"
 author: "John Lukach"
 tags: aws bedrock lambda llm pdf pipeline
 ---
