@@ -1,0 +1,16 @@
+---
+layout: default
+title: BuildIt
+permalink: /buildit/
+---
+
+{% assign series_posts = site.posts | where_exp: "post", "post.title contains 'BuildIt #'" %}
+{% for post in series_posts %}
+  <p class="view">
+    <a href="{{ post.url | relative_url }}">{{ post.title }}</a><br />
+    by {{ post.author | default: site.author }} on {{ post.date | date: "%B %d, %Y" }}
+  </p>
+  {% unless forloop.last %}
+    <hr style="border: 0; border-top: 1px solid #e5e5e5; margin: 1rem 0;">
+  {% endunless %}
+{% endfor %}
