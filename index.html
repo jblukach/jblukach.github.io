@@ -38,7 +38,7 @@
         {% for post in featured_posts %}
           <p class="view">
             <a href="{{ post.url }}">{{ post.title }}</a><br />
-             by {{ post.author | default: site.author }} on {{ post.date | date: "%B %d, %Y" }}
+            by {{ post.author | default: site.author }} on {{ post.date | date: "%B %d, %Y" }}
           </p>
           {% unless forloop.last %}
             <hr style="border: 0; border-top: 1px solid #e5e5e5; margin: 1rem 0;">
