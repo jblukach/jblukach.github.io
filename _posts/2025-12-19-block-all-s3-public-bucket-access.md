@@ -2,7 +2,7 @@
 layout: post
 title: "ClickOps #13 - Block All S3 Public Bucket Access"
 author: "John Lukach"
-tags: aws block bucket public s3
+tags: [aws, s3, public-access, bucket-policy, security]
 ---
 
 Public S3 buckets have caused many security incidents. One of my favorite releases from re:Invent this year was S3 Policies. This walkthrough shows how I enabled the feature and attached a policy to block public bucket access.

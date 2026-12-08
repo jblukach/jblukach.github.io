@@ -2,7 +2,7 @@
 layout: post
 title: "ClickOps #20 - Centralized CloudWatch Observability"
 author: "John Lukach"
-tags: aws centralized cloudwatch observability
+tags: [aws, cloudwatch, log-centralization, observability, cross-account]
 ---
 
 On [September 17, 2025](https://aws.amazon.com/about-aws/whats-new/2025/09/amazon-cloudwatch-cross-account-cross-region-log-centralization/), Amazon Web Services (AWS) released one of my favorite features of the year: [CloudWatch Logs Centralization](https://aws.amazon.com/blogs/mt/simplifying-log-management-using-amazon-cloudwatch-logs-centralization/).

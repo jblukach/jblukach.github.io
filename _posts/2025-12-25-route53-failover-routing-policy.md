@@ -2,7 +2,7 @@
 layout: post
 title: "ClickOps #19 - Route53 Failover Routing Policy"
 author: "John Lukach"
-tags: aws route53 failover policy
+tags: [aws, route53, dns, failover-routing, high-availability]
 ---
 
 I prefer managing resources with infrastructure as code (IaC), but I ran into a deployment issue with the Cloud Development Kit (CDK) constructs for a Route 53 failover routing policy. This walkthrough shows the console steps I used instead.

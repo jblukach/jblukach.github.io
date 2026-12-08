@@ -2,7 +2,7 @@
 layout: post
 title: "ClickOps #22 - CloudTrail Lake Migration"
 author: "John Lukach"
-tags: aws cloudtrail lake logs
+tags: [aws, cloudtrail-lake, cloudwatch, migration, data-retention]
 ---
 
 Since May 31, 2026, new customers have not been able to access CloudTrail Lake. That is disappointing, especially after AWS had made the service so useful.

@@ -2,7 +2,7 @@
 layout: post
 title: "ClickOps #17 - Create Advanced Budget Alert"
 author: "John Lukach"
-tags: aws budget alert cost
+tags: [aws, budgets, cost-management, alerts]
 ---
 
 I configured budget alerts in $20 increments. Notifications are typically delayed by about 24 hours.

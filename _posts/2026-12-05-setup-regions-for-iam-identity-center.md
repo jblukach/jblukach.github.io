@@ -2,7 +2,7 @@
 layout: post
 title: "ClickOps #21 - Set Up Regions for IAM Identity Center"
 author: "John Lukach"
-tags: aws iam identity center sso
+tags: [aws, iam-identity-center, multi-region, kms, key-replication]
 ---
 
 On February 3, 2026, Amazon Web Services added multi-Region support to AWS IAM Identity Center.

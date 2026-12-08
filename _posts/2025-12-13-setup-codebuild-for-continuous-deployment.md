@@ -2,7 +2,7 @@
 layout: post
 title: "ClickOps #7 - Setup CodeBuild for Continuous Deployment"
 author: "John Lukach"
-tags: aws cicd codebuild github actions oidc
+tags: [aws, codebuild, github-actions, oidc, continuous-deployment]
 ---
 
 I want CodeBuild to deploy my stacks once a month for continuous deployment. A GitHub Actions workflow triggers the build using an OpenID Connect (OIDC) provider.

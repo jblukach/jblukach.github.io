@@ -2,7 +2,7 @@
 layout: post
 title: "ClickOps #18 - Deploy API Gateway Logging"
 author: "John Lukach"
-tags: aws api gateway logs
+tags: [aws, api-gateway, cloudwatch, logging]
 ---
 
 I prefer managing resources with infrastructure as code (IaC), but some configuration still requires a console step. Although the Cloud Development Kit (CDK) can create the API Gateway role for writing logs to CloudWatch, I could not use it to perform the one-time configuration in each Region.

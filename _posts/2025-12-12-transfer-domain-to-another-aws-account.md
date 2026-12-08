@@ -2,7 +2,7 @@
 layout: post
 title: "ClickOps #6 - Transfer Domain to another AWS Account"
 author: "John Lukach"
-tags: aws dns domain hosted-zone route53
+tags: [aws, route53, dns, domain-transfer, hosted-zone]
 ---
 
 Now that CloudFormation StackSets has deployed the Cloud Development Kit (CDK) bootstrap template, I can use infrastructure as code (IaC) from my GitHub profile to create Route 53 public hosted zones.

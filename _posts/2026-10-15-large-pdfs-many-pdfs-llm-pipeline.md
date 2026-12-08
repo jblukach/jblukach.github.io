@@ -2,7 +2,7 @@
 layout: post
 title: "BuildIt #3 - Large PDFs, Many PDFs: LLM Pipeline"
 author: "John Lukach"
-tags: aws bedrock lambda llm pdf pipeline
+tags: [aws, bedrock, lambda, llm, pdf-processing, document-processing]
 ---
 
 Shorter study notes are not much use if they leave out the default setting, the service limit, or the exception that changes an answer.

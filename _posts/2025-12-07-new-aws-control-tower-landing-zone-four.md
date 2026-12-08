@@ -2,7 +2,7 @@
 layout: post
 title: "ClickOps #1 - New AWS Control Tower Landing Zone 4.0"
 author: "John Lukach"
-tags: aws management account control tower
+tags: [aws, control-tower, landing-zone, management-account]
 ---
 
 I was excited about the release of AWS Control Tower landing zone version 4.0 on November 12, 2025, because it added the option to disable AWS Config. I had already been running Control Tower with Config disabled for a long time.

@@ -2,7 +2,7 @@
 layout: post
 title: "ClickOps #16 - Create Cost Anomaly Monitor"
 author: "John Lukach"
-tags: aws budget cost anomaly
+tags: [aws, cost-anomaly-detection, billing, sns, alerts]
 ---
 
 AWS automatically created a cost anomaly monitor when I created the management account. I removed the default monitor before setting up my own.

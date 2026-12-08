@@ -2,7 +2,7 @@
 layout: post
 title: "BuildIt #4 - Highly Available Customer Identity"
 author: "John Lukach"
-tags: aws cognito identity failover mfa cloudfront passkeys
+tags: [aws, cognito, customer-identity, high-availability, mfa, passkeys, cloudfront]
 ---
 
 Every application that gets its own login page also gets its own password

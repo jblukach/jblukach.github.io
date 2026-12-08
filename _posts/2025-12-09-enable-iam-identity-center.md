@@ -2,7 +2,7 @@
 layout: post
 title: "ClickOps #3 - Enable IAM Identity Center"
 author: "John Lukach"
-tags: aws iam identity center sso
+tags: [aws, iam-identity-center, sso, access-management]
 ---
 
 For this landing zone, I chose us-east-2 (USE2) for IAM Identity Center because I prefer not to depend on us-east-1 (USE1), where I have experienced more AWS outages.

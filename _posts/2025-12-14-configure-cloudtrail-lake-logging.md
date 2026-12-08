@@ -2,7 +2,7 @@
 layout: post
 title: "ClickOps #8 - Configure CloudTrail Lake Logging"
 author: "John Lukach"
-tags: aws cloudtrail lake logs
+tags: [aws, cloudtrail, cloudtrail-lake, centralized-logging]
 ---
 
 CloudTrail Event History is available by default and retains events for 90 days in each account and Region. I use CloudTrail Lake to centralize events with one-year retention, avoiding the extra work of managing S3 logs.

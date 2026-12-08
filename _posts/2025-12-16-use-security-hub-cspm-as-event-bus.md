@@ -2,7 +2,7 @@
 layout: post
 title: "ClickOps #10 - Use Security Hub CSPM as Event Bus"
 author: "John Lukach"
-tags: aws security hub alerts
+tags: [aws, security-hub, cspm, security-findings, event-bus]
 ---
 
 I use Security Hub CSPM as a central event bus for security alerts across accounts and Regions.

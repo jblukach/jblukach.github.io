@@ -2,7 +2,7 @@
 layout: post
 title: "ClickOps #15 - Enable Compute Optimizer Hub"
 author: "John Lukach"
-tags: aws budget compute optimizer
+tags: [aws, compute-optimizer, cost-optimization, recommendations]
 ---
 
 Cost management is an important part of running a cloud environment, so I wanted to try AWS Compute Optimizer.

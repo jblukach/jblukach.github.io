@@ -2,7 +2,7 @@
 layout: post
 title: "ClickOps #4 - Quota Increase for Organizations"
 author: "John Lukach"
-tags: aws accounts service quotas
+tags: [aws, organizations, account-limits, service-quotas]
 ---
 
 I reached the concurrent account-creation limit of five, with a maximum quota of ten accounts. To continue, I needed to request an increase to the AWS Organizations account quota. I prefer using separate accounts as security boundaries, and I should have created dedicated accounts for CloudTrail logs and GuardDuty monitoring first. My landing zone setup is now waiting for AWS Support to increase the quota.

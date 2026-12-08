@@ -2,7 +2,7 @@
 layout: post
 title: "BuildIt #1 - Minimum Viable Landing Zone"
 author: "John Lukach"
-tags: aws minimum viable landing zone
+tags: [aws, control-tower, landing-zone, security, aws-config]
 ---
 
 AWS Control Tower became generally available on June 24, 2019, as a managed service for governing AWS accounts. It followed AWS Landing Zone, a manual collection of best practices. [AWS Organizations Formation](https://github.com/org-formation) launched its first landing zone release on March 10, 2020, and the initial [Landing Zone Accelerator on AWS](https://github.com/awslabs/landing-zone-accelerator-on-aws) followed on May 23, 2022, to address gaps in the managed service.

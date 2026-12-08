@@ -2,7 +2,7 @@
 layout: post
 title: "ClickOps #23 - CloudWatch Unified Data Management"
 author: "John Lukach"
-tags: aws cloudwatch cloudtrail lake logs
+tags: [aws, cloudwatch, cloudtrail, unified-data-management, logging]
 ---
 
 CloudWatch Unified Data Management was released on December 2, 2025, and is recommended as a migration path for CloudTrail Lake customers.

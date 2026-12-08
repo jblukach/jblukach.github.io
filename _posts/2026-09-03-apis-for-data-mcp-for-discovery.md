@@ -2,7 +2,7 @@
 layout: post
 title: "BuildIt #2 - APIs for Data, MCP for Discovery"
 author: "John Lukach"
-tags: aws api mcp strategy
+tags: [aws, api-gateway, mcp, endpoint-discovery, architecture]
 ---
 
 Model Context Protocol (MCP) has quickly become the standard for giving AI agents access to external tools. But after building production systems with it, I ran into a practical bottleneck: forcing every high-volume data request through an MCP tool wrapper creates unnecessary overhead.

@@ -2,7 +2,7 @@
 layout: post
 title: "ClickOps #9 - Enable GuardDuty Threat Monitoring"
 author: "John Lukach"
-tags: aws guardduty threat monitoring
+tags: [aws, guardduty, threat-detection, security-monitoring]
 ---
 
 Amazon GuardDuty provides security monitoring using CloudTrail, VPC Flow Logs, and Route 53 DNS logs. Enable it in every Region used by the organization. Service control policies (SCPs) do not apply to the management account.

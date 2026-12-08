@@ -2,7 +2,7 @@
 layout: post
 title: "ClickOps #11 - Shipping Basic Security Alerts to Email"
 author: "John Lukach"
-tags: aws eventbridge rule sns
+tags: [aws, guardduty, security-hub, eventbridge, sns, email-alerts]
 ---
 
 If an alert fires and no one hears about it, what is the point?

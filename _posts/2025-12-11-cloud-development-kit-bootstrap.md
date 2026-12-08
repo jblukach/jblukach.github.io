@@ -2,7 +2,7 @@
 layout: post
 title: "ClickOps #5 - Cloud Development Kit Bootstrap"
 author: "John Lukach"
-tags: aws cdk cloudformation stacksets bootstrap
+tags: [aws, cdk, cloudformation, stacksets, bootstrap]
 ---
 
 I use CloudFormation StackSets to deploy the Cloud Development Kit (CDK) bootstrap template across the organization as I move from ClickOps to infrastructure as code (IaC). First, enable trusted access for CloudFormation StackSets in the management account.

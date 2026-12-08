@@ -2,7 +2,7 @@
 layout: post
 title: "ClickOps #24 - AWS Ops Agent for FinOps Preview"
 author: "John Lukach"
-tags: aws agent billing budget cost finops
+tags: [aws, finops, aws-billing, cost-management, ops-agent]
 ---
 
 This walkthrough sets up the AWS Ops Agent for FinOps Preview across an organization, using a delegated administrator account and Billing and Cost Management Data Hub.

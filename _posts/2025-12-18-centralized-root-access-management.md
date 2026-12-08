@@ -2,7 +2,7 @@
 layout: post
 title: "ClickOps #12 - Centralized Root Access Management"
 author: "John Lukach"
-tags: aws lockdown mfa root
+tags: [aws, organizations, root-access-management, mfa, identity-security]
 ---
 
 Securing each root user and enabling multi-factor authentication (MFA) is essential. As an organization grows, managing root access account by account becomes harder. AWS Root Access Management can simplify this work.
