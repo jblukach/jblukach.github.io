@@ -41,7 +41,7 @@ The [CDK bootstrap](https://blog.lukach.io/2025/12/11/cloud-development-kit-boot
 
 - **Development and data processing:** `USE2` (`us-east-2`).
 - **High availability:** `USE1` (`us-east-1`) is primary and `USW2` (`us-west-2`) is secondary.
-- **Public ingress:** `api.lukach.io` is served by a multi-Region HTTP API Gateway with Route53 failover. USE1 is primary and USW2 is secondary; the [MCP discovery endpoint](https://api.lukach.io/mcp) lists the available APIs.
+- **Public ingress:** `api.lukach.io` is served by a multi-Region HTTP API Gateway with Route53 failover. The [MCP discovery endpoint](https://api.lukach.io/mcp) lists the available APIs.
 - **Service access:** Lambda resource-based policies let API Gateway in another account invoke functions; internal AWS workloads can invoke Lambda directly.
 
 These components are built with IaC rather than one-off console steps. The [domains](https://github.com/jblukach/domains) repository manages DNS for `api.lukach.io`, the [api](https://github.com/jblukach/api) repository provisions the network and regional ingress, and [geo](https://github.com/jblukach/geo) is an example application using it.
