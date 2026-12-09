@@ -21,7 +21,7 @@ Enable **Auto-enable** so new accounts joining the organization receive security
 
 [![guardduty auto enable](/images/2025/12/15/4-guardduty.png)](/images/2025/12/15/4-guardduty.png)
 
-In addition to the foundational data sources, I enabled S3 Protection to monitor my buckets.
+I also enabled S3 Protection to monitor my buckets.
 
 [![enable guardduty](/images/2025/12/15/5-guardduty.png)](/images/2025/12/15/5-guardduty.png)
 

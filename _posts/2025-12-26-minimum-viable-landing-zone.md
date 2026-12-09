@@ -56,7 +56,7 @@ I monitor costs for budgetary and security reasons. Unexpected EC2 spending coul
 
 ## Application migration
 
-With the MVLZ in place, I can spend more time on security and less time maintaining infrastructure. I ported the [MaxMind GeoLite2](https://github.com/jblukach/geolite) stack to the new AWS environment to confirm that it works as expected.
+With the MVLZ in place, I can spend more time on security and less time maintaining infrastructure. I ported the [MaxMind GeoLite2](https://github.com/jblukach/geo) stack to the new AWS environment to confirm that it works as expected.
 
 ### Continuous deployment
 
@@ -69,7 +69,7 @@ I use the Cloud Development Kit (CDK) for IaC and AWS CodeBuild for continuous d
 
 I transferred my domains to a central AWS account to simplify management, using the [domains](https://github.com/jblukach/domains) repository.
 
-- [ClickOps #6 - Transfer Domain to another AWS Account](https://blog.lukach.io/2025/12/12/transfer-domain-to-another-aws-account.html)
+- [ClickOps #6 - Transfer Domain to Another AWS Account](https://blog.lukach.io/2025/12/12/transfer-domain-to-another-aws-account.html)
 
 ### Centralized network ingress
 
@@ -80,13 +80,13 @@ I moved from distributed ingress to a centralized model using API Gateway from t
 
 ### Patching
 
-An earlier project, [packages](https://blog.lukach.io/2025/03/23/aws-lambda-layer-patching.html), was over-engineered. I simplified the process and now use the [stacksets](https://github.com/jblukach/stacksets) repository to publish updated Python packages weekly. GuardDuty Malware Protection for S3 scans the packages stored in S3.
+An earlier Lambda-layer patching project had become over-engineered. I simplified the process and now use the [stacksets](https://github.com/jblukach/stacksets) repository to publish updated Python packages weekly. GuardDuty Malware Protection for S3 scans the packages stored in S3.
 
 - [ClickOps #14 - Malware Protection for S3 Buckets](https://blog.lukach.io/2025/12/20/malware-protection-for-s3-buckets.html)
 
 ### Centralized data processing
 
-The [MaxMind GeoLite2](https://github.com/jblukach/geolite) service runs in USE1 and USW2 with DNS failover. Its data processing runs in USE2, where I do not need the same level of availability.
+The [MaxMind GeoLite2](https://github.com/jblukach/geo) service runs in USE1 and USW2 with DNS failover. Its data processing runs in USE2, where I do not need the same level of availability.
 
 ## Next steps
 

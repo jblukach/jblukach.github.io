@@ -147,4 +147,4 @@ Assembly is not an atomic release of the collection. The inventory check happens
 
 For another collection, I would start by deciding what must survive the edit. In study notes, a default value or a qualification can matter more than a whole page of explanation. A different use case will have different priorities.
 
-The pipeline gives each chunk a path from source to edited output, with places to inspect and recover the work. Whether those outputs are worth reading still comes down to what the prompt asks for and what review catches. Getting smaller files is easy to measure. Getting useful notes takes a closer look.
+The pipeline lets me inspect and retry each chunk, but it does not verify that the finished notes are accurate. I still need to review the output against the source.

@@ -47,7 +47,7 @@ Configure a centralization rule to consolidate CloudWatch data in the central US
 
 [![centralized cloudwatch](/images/2025/12/26/13-cloudwatch.png)](/images/2025/12/26/13-cloudwatch.png)
 
-Finally, enable resource tags on telemetry to unlock advanced CloudWatch features in each Region you use.
+Finally, enable resource tags on telemetry to use advanced CloudWatch features in each Region.
 
 [![centralized cloudwatch](/images/2025/12/26/14-cloudwatch.png)](/images/2025/12/26/14-cloudwatch.png)
 

@@ -5,11 +5,9 @@ author: "John Lukach"
 tags: [aws, api-gateway, mcp, endpoint-discovery, architecture]
 ---
 
-Model Context Protocol (MCP) has quickly become the standard for giving AI agents access to external tools. But after building production systems with it, I ran into a practical bottleneck: forcing every high-volume data request through an MCP tool wrapper creates unnecessary overhead.
+When I built systems with Model Context Protocol (MCP), I found it useful for discovery but unnecessary for every data request. For example, an IP geolocation request for 300 addresses can go directly to an HTTP endpoint instead of wrapping the payload in an MCP tool call.
 
-When an AI agent needs to geolocate a batch of 300 IP addresses, wrapping each request in an MCP tool payload adds protocol translation, SSE streaming transport management, and client-side tool binding dependencies. Standard HTTP REST endpoints and direct Lambda invocations already handle high throughput, low latency, rate limiting, and multi-region failover cleanly.
-
-That realization led to a core rule for my infrastructure: **APIs handle the data plane, while MCP handles the control plane.**
+I use MCP to describe the API and HTTP or Lambda to carry the data. That keeps the discovery and data paths separate.
 
 Instead of building heavy MCP microservices, I split the architecture across three repositories:
 
@@ -41,13 +39,13 @@ Instead of building heavy MCP microservices, I split the architecture across thr
                            +--------------------+
 ```
 
-## The Pattern: Teach the Agent, Don't Proxy the Payload
+## MCP for Discovery, HTTP for Data
 
-Most MCP implementations treat the protocol as a heavy proxy where every data request travels through a tool call. I flipped that sequence:
+The agent first discovers the endpoint and its instructions, then calls the API directly:
 
 1. **Discovery**: The agent queries the MCP server (or a plain HTTP discovery URL) to see what endpoints exist.
-2. **Instruction Blueprint**: The MCP server returns a JSON blueprint containing the target URL, HTTP method, required headers, JSON schema, rate limits, regional failover rules, and explicit instructions.
-3. **Direct Execution**: The agent calls the public API Gateway directly using its own HTTP client (`curl`, `fetch`, or Python `requests`) — bypassing the MCP layer for raw data transfers.
+2. **Instructions**: The MCP server returns a JSON blueprint containing the target URL, HTTP method, required headers, JSON schema, rate limits, regional failover rules, and explicit instructions.
+3. **Direct request**: The agent calls the public API Gateway directly using its own HTTP client (`curl`, `fetch`, or Python `requests`).
 
 If an agent runs in a locked-down environment without direct network access, the MCP server still exposes a fallback `geo_lookup` tool proxy. But direct HTTP execution is the primary path.
 
@@ -109,7 +107,7 @@ The `mcp` repository deploys a serverless MCP server using FastMCP and Mangum, r
 
 ## How an Agent Interacts with the System
 
-When an AI agent needs to process IP geolocation data, it goes through three simple steps:
+An IP geolocation request follows three steps:
 
 ### 1. Discover Available Endpoints
 The agent probes the discovery endpoint:
@@ -202,9 +200,6 @@ To deploy this environment from scratch:
    - Deploy `ApiUse1` (creates Route 53 zone), then deploy `ApiUse2` and `ApiUsw2`.
 5. **Verify Failover**: Monitor `/health` endpoints and test DNS failover behavior when `us-east-1` health checks fail.
 
-## Key Takeaways
+## Why I split the paths
 
-Using APIs for data transfer and MCP for control plane discovery provides clear operational advantages:
-- **Low Latency & High Throughput**: Data payloads move directly over HTTP/2 or AWS SDK Lambda invocations without MCP framing overhead.
-- **Self-Describing Workloads**: AI agents dynamically inspect endpoints, discover JSON schemas, and learn failover routes on demand.
-- **Multi-Region Resiliency**: Route 53 health checks ensure public traffic fails over cleanly across regions if an outage occurs.
+The MCP service returns the API contract and endpoint details. Public requests go through API Gateway, while internal AWS workloads can invoke Lambda directly. The data request does not need to pass through the discovery service.

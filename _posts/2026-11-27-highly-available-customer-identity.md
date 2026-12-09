@@ -5,10 +5,9 @@ author: "John Lukach"
 tags: [aws, cognito, customer-identity, high-availability, mfa, passkeys, cloudfront]
 ---
 
-Every application that gets its own login page also gets its own password
-table, MFA flow, reset emails, and audit trail. A central identity provider
-fixes that, which is why companies pay Okta or Auth0 for one. For customer
-sign-in, I built the same core from AWS managed services in two CDK apps:
+I wanted one customer sign-in service for multiple applications, rather than
+maintaining a separate password store, MFA flow, reset emails, and audit trail
+for each. I built it with AWS managed services in two CDK apps:
 
 - [cognito](https://github.com/jblukach/cognito) is the identity provider: a
   Cognito user pool replicated across two Regions, with its login pages at
@@ -117,10 +116,6 @@ with no minimum. The Plus tier used here lists at $0.02 per active user, so
 second per-user add-on. Essentials is $0.015 with the first 10,000 users free,
 if you can live without threat protection and with a one-day recovery window.
 Route 53, KMS, Secrets Manager, and Lambda@Edge bill by usage.
-
-That pricing is why this fits both ends of the market. A small business pays
-for the customers it has, with no seat minimum or contract. A large one gets
-multi-Region sign-in and threat protection at a published per-user price.
 
 What the money does not buy is the product around the identity provider.
 Administration is the AWS console and CLI. There is no app catalog, support
