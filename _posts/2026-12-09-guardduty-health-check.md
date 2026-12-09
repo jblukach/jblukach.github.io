@@ -16,7 +16,7 @@ AWS added several new GuardDuty features at pre:Invent 2026:
 
 What I really wanted was a way to centralize GuardDuty alerts without requiring Security Hub, so I built a custom solution to aggregate them.
 
-You can find it on [GitHub](https://github.com/jblukach/guardduty).
+[https://github.com/jblukach/guardduty](https://github.com/jblukach/guardduty)
 
 ### Health Check
 
