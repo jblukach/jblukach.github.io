@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "BuildIt #1 - Minimum Viable Landing Zone"
+title: "BuildIt #1 - Minimum Viable Landing Zone v1"
 author: "John Lukach"
 tags: [aws, control-tower, landing-zone, security, aws-config]
 ---
