@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "ClickOps #6 - Transfer Domain to another AWS Account"
+title: "ClickOps #6 - Transfer Domain to Another AWS Account"
 author: "John Lukach"
 tags: [aws, route53, dns, domain-transfer, hosted-zone]
 ---

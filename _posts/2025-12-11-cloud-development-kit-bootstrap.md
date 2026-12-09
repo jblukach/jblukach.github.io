@@ -86,3 +86,5 @@ Now create a service-managed StackSet to configure the required IAM permissions.
 [![stacksets](/images/2025/12/11/13-stacksets.png)](/images/2025/12/11/13-stacksets.png)
 
 ### Review
+
+Review the StackSet configuration, then submit it to deploy the CDK bootstrap permissions to the selected accounts and Regions.

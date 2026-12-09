@@ -33,4 +33,4 @@ I also increased the frequency at which GuardDuty publishes findings. Repeat the
 
 [![malware protection](/images/2025/12/15/7-guardduty.png)](/images/2025/12/15/7-guardduty.png)
 
-Finally, return to the management account and enable Malware Protection, which only needs to be configured in one Region. I wish the other GuardDuty settings were not Region-specific, too.
+Finally, return to the management account and enable the delegated administrator's **Permissions** setting. This lets the delegated administrator attach the permissions needed to run malware scans in member accounts. The setting is Region-specific, so repeat it in every Region where you plan to use GuardDuty-initiated malware scans. See the [AWS multi-account malware protection guidance](https://docs.aws.amazon.com/guardduty/latest/ug/configure-malware-protection-guardduty-initiated-multi-account.html).

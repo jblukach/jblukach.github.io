@@ -7,7 +7,7 @@ tags: [aws, control-tower, landing-zone, management-account]
 
 I was excited about the release of AWS Control Tower landing zone version 4.0 on November 12, 2025, because it added the option to disable AWS Config. I had already been running Control Tower with Config disabled for a long time.
 
-[https://docs.aws.amazon.com/en_us/controltower/latest/userguide//2025-all.html#lz-40](https://docs.aws.amazon.com/en_us/controltower/latest/userguide//2025-all.html#lz-40)
+[https://docs.aws.amazon.com/controltower/latest/userguide/2025-all.html#lz-40](https://docs.aws.amazon.com/controltower/latest/userguide/2025-all.html#lz-40)
 
 I was hesitant to update my landing zone because the announcement described breaking changes to IAM Identity Center and security roles when Config is disabled. AWS Organizations continues to add services, increasing complexity and the risk of unplanned outages. As with software development, I believe there should be separate development and production landing zones for validating operational and security changes.
 

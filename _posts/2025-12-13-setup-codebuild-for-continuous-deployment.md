@@ -5,7 +5,7 @@ author: "John Lukach"
 tags: [aws, codebuild, github-actions, oidc, continuous-deployment]
 ---
 
-I want CodeBuild to deploy my stacks once a month for continuous deployment. A GitHub Actions workflow triggers the build using an OpenID Connect (OIDC) provider.
+I use GitHub Actions to start a CodeBuild-hosted runner on pushes to `main` and on a monthly schedule. The workflow uses OpenID Connect (OIDC) to authenticate to AWS.
 
 [![github oidc](/images/2025/12/13/1-codebuild.png)](/images/2025/12/13/1-codebuild.png)
 
