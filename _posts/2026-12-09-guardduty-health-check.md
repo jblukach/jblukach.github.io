@@ -5,29 +5,29 @@ author: "John Lukach"
 tags: [aws, guardduty, organizations, centralized-security, health-check]
 ---
 
-A bunch of new features were added to GuardDuty for pre:Invent 2026.
+AWS added several new GuardDuty features at pre:Invent 2026:
 
-• Custom Detection Rules
-• Threat Detection Rules for Runtime Monitoring
-• Expanded RDS Protection
-• GuardDuty AI Protection
-• AI-Powered Investigations
-• Sensitive File Modification Detections
+- Custom Detection Rules
+- Threat Detection Rules for Runtime Monitoring
+- Expanded RDS Protection
+- GuardDuty AI Protection
+- AI-Powered Investigations
+- Sensitive File Modification Detections
 
-What I really wanted was a way to centralize GuardDuty alerts without needing Security Hub, so I built a custom solution to aggregate them.
+What I really wanted was a way to centralize GuardDuty alerts without requiring Security Hub, so I built a custom solution to aggregate them.
 
 [https://github.com/jblukach/guardduty](https://github.com/jblukach/guardduty)
 
 ### Health Check
 
-I always like to double-check that the 15-minute dwell time for EventBridge events is set.
+After enabling GuardDuty, I verify the EventBridge settings and the 15-minute event dwell time.
 
 [![guardduty-check-settings](/images/2026/12/09/1-guardduty-check-settings.png)](/images/2026/12/09/1-guardduty-check-settings.png)
 
-GuardDuty added the capability to centrally manage policies for enabled protection plans.
+GuardDuty now supports centralized policies for enabled protection plans.
 
 [https://docs.aws.amazon.com/organizations/latest/userguide/orgs_manage_policies_guardduty.html](https://docs.aws.amazon.com/organizations/latest/userguide/orgs_manage_policies_guardduty.html)
 
-It might still be easier to flip through the 17 default regions to guarantee the required protection plans are enabled in the delegated administrator account.
+For a critical security service such as GuardDuty, review every enabled Region and confirm that the required protection plans are enabled in the delegated administrator account. There are 17 default AWS Regions to check.
 
 [![guardduty-review-plans](/images/2026/12/09/2-guardduty-review-plans.png)](/images/2026/12/09/2-guardduty-review-plans.png)
