@@ -6,7 +6,7 @@ tags: [aws]
 ---
 
 
-[![enable-organizational-health-view](/images/2026/12/08/1-enable-organizational-health-view.png.png)](/images/2026/12/08/1-enable-organizational-health-view.png.png)
+[![enable-organizational-health-view](/images/2026/12/08/1-enable-organizational-health-view.png)](/images/2026/12/08/1-enable-organizational-health-view.png)
 
 
 [![user-notifications-delegated](/images/2026/12/08/2-user-notifications-delegated.png)](/images/2026/12/08/2-user-notifications-delegated.png)
