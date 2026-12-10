@@ -21,18 +21,14 @@
           <img src="{{ site.logo | relative_url }}" alt="Gone Fishing!" />
         {% endif %}
 
-        <nav aria-label="Post categories">
-          <p><a href="{{ '/buildit/' | relative_url }}">BuildIt</a></p>
-          <p><a href="{{ '/clickops/' | relative_url }}">ClickOps</a></p>
-          <p><a href="{{ '/microblog/' | relative_url }}">MicroBlog</a></p>
+        <nav class="category-nav" aria-label="Post categories">
+          <a href="{{ '/buildit/' | relative_url }}" {% if page.url == '/buildit/' %}aria-current="page"{% endif %}>BuildIt</a>
+          <a href="{{ '/clickops/' | relative_url }}" {% if page.url == '/clickops/' %}aria-current="page"{% endif %}>ClickOps</a>
+          <a href="{{ '/microblog/' | relative_url }}" {% if page.url == '/microblog/' %}aria-current="page"{% endif %}>MicroBlog</a>
         </nav>
 
       </header>
       <section>
-
-      {% unless page.layout == "post" %}
-        <h2>{{ site.title | default: site.github.repository_name }}</h2>
-      {% endunless %}
 
       {{ content }}
 

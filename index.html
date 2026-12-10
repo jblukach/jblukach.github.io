@@ -23,16 +23,14 @@
           <img src="{{ site.logo | relative_url }}" alt="Gone Fishing!" />
         {% endif %}
 
-        <nav aria-label="Post categories">
-          <p><a href="{{ '/buildit/' | relative_url }}">BuildIt</a></p>
-          <p><a href="{{ '/clickops/' | relative_url }}">ClickOps</a></p>
-          <p><a href="{{ '/microblog/' | relative_url }}">MicroBlog</a></p>
+        <nav class="category-nav" aria-label="Post categories">
+          <a href="{{ '/buildit/' | relative_url }}">BuildIt</a>
+          <a href="{{ '/clickops/' | relative_url }}">ClickOps</a>
+          <a href="{{ '/microblog/' | relative_url }}">MicroBlog</a>
         </nav>
 
       </header>
       <section>
-
-        <h2>{{ site.title | default: site.github.repository_name }}</h2>
 
         {% assign featured_posts = site.posts | where_exp: "post", "post.title contains 'BuildIt #'" %}
         {% for post in featured_posts %}
